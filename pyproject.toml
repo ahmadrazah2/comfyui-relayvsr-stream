@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-relayvsr-stream"
+description = "Streaming RelayVSR video upscale: 2x/4x up to 4K with a few GB of RAM instead of tens of GB. Keeps the sound."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = ["numpy"]
+
+[project.urls]
+Repository = "https://github.com/ahmadrazah2/comfyui-relayvsr-stream"
+
+[tool.comfy]
+PublisherId = "YOUR_PUBLISHER_ID"
+DisplayName = "RelayVSR Stream"
+Icon = ""
