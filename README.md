@@ -11,13 +11,13 @@ upscaled frame straight into ffmpeg. Only the keyframes and one window of frames
 
 ## Results
 
-**"Neon in My Veins", 480p → 4K (4x)**: left the 480p input simply stretched, right RelayVSR 4x (zoomed in, 1.5 s)
+**"Neon in My Veins", 480p → 4K (4x)**: left the 480p input simply stretched, right RelayVSR 4x (zoomed in)
 
 ![Neon in My Veins, 480p to 4K, 4x](examples/neon_480p_to_4k_x4.gif)
 
 Full 15 s split-screen video (left half input, right half upscaled, with sound): [neon_480p_to_4k_x4.mp4](examples/neon_480p_to_4k_x4.mp4)
 
-**480p → 4K (4x)**: left the 480p input simply stretched, right RelayVSR 4x (zoomed in, 1.5 s)
+**480p → 4K (4x)**: left the 480p input simply stretched, right RelayVSR 4x (zoomed in)
 
 ![480p to 4K, 4x](examples/yuja_480p_to_4k_x4.gif)
 
