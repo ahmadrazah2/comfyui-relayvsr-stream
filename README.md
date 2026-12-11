@@ -9,6 +9,20 @@ A 15 second 2560×1440 video upscaled 2x needs about **64 GB of RAM**.
 These two nodes run the same model maths but read the input frame by frame from the file and pipe every
 upscaled frame straight into ffmpeg. Only the keyframes and one window of frames are held at a time.
 
+## Results
+
+**480p → 4K (4x)**: left the 480p input simply stretched, right RelayVSR 4x (zoomed in, 1.5 s)
+
+![480p to 4K, 4x](examples/yuja_480p_to_4k_x4.gif)
+
+Full 15 s split-screen video (left half input, right half upscaled, with sound): [yuja_480p_to_4k_x4.mp4](examples/yuja_480p_to_4k_x4.mp4)
+
+**1080p → 4K (2x)**
+
+![1080p to 4K, 2x](examples/yuja_1080p_to_4k_x2.gif)
+
+Full 15 s split-screen video: [yuja_1080p_to_4k_x2.mp4](examples/yuja_1080p_to_4k_x2.mp4)
+
 ## Measured (RTX 4090 48 GB, Windows, ComfyUI 0.46)
 
 | Input (15 s, 24 fps) | Scale | Output | Time | ComfyUI RAM peak |
@@ -54,7 +68,7 @@ and the matching RelayFlash VAE (`models/vae`), both for the same factor. The ex
 `relayvsr_x2_lightx2v_int8_convrot` + `relayvsr_flash_vae_x2_fp32` (2x) and `relayvsr_x4_int8_convrot` +
 `relayvsr_flash_vae_x4_fp32` (4x); rename them in the loaders if yours differ.
 
-## Examples
+## Example workflows
 
 `example_workflows/relayvsr_stream_2x.json` and `relayvsr_stream_4x.json`: drag one into ComfyUI and upload
 your video in **Load Video**.
