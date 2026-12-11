@@ -23,6 +23,12 @@ Full 15 s split-screen video (left half input, right half upscaled, with sound):
 
 Full 15 s split-screen video (left half input, right half upscaled, with sound): [yuja_720p_to_4k_x4.mp4](examples/yuja_720p_to_4k_x4.mp4)
 
+**1080p → 4K (2x)**: left the 1080p input simply stretched, right RelayVSR 2x (zoomed in)
+
+![1080p to 4K, 2x](examples/ahmad_1080p_to_4k_x2.gif)
+
+Full 5 s split-screen video (left half input, right half upscaled, with sound): [ahmad_1080p_to_4k_x2.mp4](examples/ahmad_1080p_to_4k_x2.mp4)
+
 ## Measured (RTX 4090 48 GB, Windows, ComfyUI 0.46)
 
 | Input (15 s, 24 fps) | Scale | Output | Time | ComfyUI RAM peak |
